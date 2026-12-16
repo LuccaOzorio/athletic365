@@ -1,0 +1,11 @@
+Athletic 365 - como publicar e instalar
+
+1. Descompacte o zip.
+2. Publique a pasta "athletic365" na Vercel, como fez com o Treino Toji
+   (projeto novo, sem framework e sem comando de build). Precisa ser HTTPS.
+3. No Android, abra o endereço no Chrome > menu > "Instalar app".
+4. Abra uma vez com internet; depois funciona offline.
+
+Os dados ficam só no aparelho. Faça backup em Ajustes todo mês.
+O endereço da Vercel é público: quem tiver o link vê o plano (treino e dieta),
+mas não vê seus registros. Exames não estão incluídos no código.
